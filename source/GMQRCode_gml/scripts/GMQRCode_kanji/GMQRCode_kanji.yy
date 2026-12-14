@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMQRCode_kanji",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMQRCode_kanji",
+  "parent":{
+    "name":"GMQRCode",
+    "path":"folders/GMQRCode.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

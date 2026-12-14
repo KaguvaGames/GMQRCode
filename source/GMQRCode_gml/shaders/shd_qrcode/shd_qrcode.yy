@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_qrcode",
+  "name":"shd_qrcode",
+  "parent":{
+    "name":"GMQRCode",
+    "path":"folders/GMQRCode.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

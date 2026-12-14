@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMQRCode",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMQRCode",
+  "parent":{
+    "name":"GMQRCode",
+    "path":"folders/GMQRCode.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

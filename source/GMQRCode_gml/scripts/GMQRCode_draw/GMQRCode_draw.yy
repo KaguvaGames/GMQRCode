@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMQRCode_draw",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMQRCode_draw",
+  "parent":{
+    "name":"GMQRCode",
+    "path":"folders/GMQRCode.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
