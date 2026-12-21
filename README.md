@@ -134,6 +134,11 @@ and Wi-Fi texts are compared letter by letter with their formats, but no phone h
 Nothing to build. `python tools/make_api_docs.py` writes docs/API.md again from the comments, `python tools/make_reference.py` the reference codes and
 `python tools/make_kanji.py` the table of Japanese characters.
 
+## Support
+
+GMQRCode is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 GMQRCode: free to use, also in games you sell. Your game's credits must say "Uses GMQRCode by Kaguva Games". See [LICENSE](LICENSE).
