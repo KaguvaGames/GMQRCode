@@ -119,14 +119,16 @@ The reference corrects one mistake of segno 1.6.6, which pads eight bits too man
 |---|---|---|---|
 | Windows 10 | 1919 pass, 0 fail | 83 of 83 | 41 of 72 |
 | macOS (M1) | 1919 pass, 0 fail | 83 of 83 | 41 of 72 |
-| iPhone 13 (iOS 27.2) | 1919 pass, 0 fail | not read | not read |
+| iPhone 13 (iOS 27.2), real phone | 1919 pass, 0 fail | not read | not read |
+| Pixel 9 (Android 17), real phone, 2026-12-22 | 1919 pass, 0 fail (40 s) | not read | not read |
 | Ubuntu 24.04 (virtual machine) | 1919 pass, 0 fail | 83 of 83 | 41 of 72 |
 | HTML5, headless Edge | 1705 pass, 0 fail | 83 of 83 | 41 of 72 |
 
 HTML5 runs fewer checks because it has only one way to search for the mask. 28 of the 31 pictures OpenCV misses have round corner squares
 (`finder_roundness`); the others are one long text, one in Japanese and one with a logo at the limit.
 
-**Not tried yet:** a real phone in front of a real screen, Android and iOS builds, and the compiled (YYC) output. The contacts, events
+**Not tried yet:** a phone's camera reading a code off a real screen, the Android emulator, the iOS simulator and the compiled (YYC) output.
+The Android test app is built with `tools/android/build_android.ps1 -Autotest`. The contacts, events
 and Wi-Fi texts are compared letter by letter with their formats, but no phone has opened them.
 
 ## Building
