@@ -13,6 +13,20 @@ qrcode_draw(code, 40, 40, 320);
 
 It only creates codes. To read them with a camera, see GMCamera.
 
+## When to use it
+
+**A good choice for:**
+
+- Codes that are made during play: a link to join a room, a player's level or a Wi-Fi network.
+- Codes in your game's colours with a logo, and a check that warns when they may not scan.
+- Every platform, also the web: it is plain GML and one shader, with no account or internet.
+
+**Better with something else:**
+
+- A code that never changes, such as a link to your website: make the picture once and add it as a sprite.
+- Reading codes with the camera: this only makes them, and GMCamera reads them.
+- Phones as game controllers: GMPhoneController already has the join code and the controller page.
+
 ## Quick start
 
 1. Copy the scripts `GMQRCode`, `GMQRCode_draw` and `GMQRCode_text` and the shader `shd_qrcode` from
