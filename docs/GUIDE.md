@@ -94,7 +94,7 @@ code = qrcode_create(qrcode_text_wifi("Arcade guests", "player;one"));   // spec
 
 var _c = new QRCodeContact();
 _c.first_name = "Ana";
-_c.organization = "Kaguva Games";
+_c.organization = "Kaguva";
 _c.email = "ana@games.example";
 code = qrcode_create(qrcode_text_contact(_c));
 

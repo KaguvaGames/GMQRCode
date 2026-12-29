@@ -152,10 +152,10 @@ Nothing to build. `python tools/make_api_docs.py` writes docs/API.md again from 
 
 ## Support
 
-GMQRCode is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMQRCode is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-GMQRCode: free to use, also in games you sell. Your game's credits must say "Uses GMQRCode by Kaguva Games". See [LICENSE](LICENSE).
+GMQRCode: free to use, also in games you sell. Your game's credits must say "Uses GMQRCode by Kaguva". See [LICENSE](LICENSE).
 "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
